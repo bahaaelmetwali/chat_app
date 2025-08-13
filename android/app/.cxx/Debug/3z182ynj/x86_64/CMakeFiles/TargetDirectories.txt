@@ -1,0 +1,2 @@
+D:/flutter project/chat_app/android/app/.cxx/Debug/3z182ynj/x86_64/CMakeFiles/edit_cache.dir
+D:/flutter project/chat_app/android/app/.cxx/Debug/3z182ynj/x86_64/CMakeFiles/rebuild_cache.dir
